@@ -637,7 +637,7 @@ def test_tiktok_returns_videos_before_stalled_transport_is_released(monkeypatch)
         assert len(calls) == 2
     finally:
         release.set()
-        assert transport_finished.wait(2), "the held transport must finish before the test exits"
+        assert transport_finished.wait(HANG_SECONDS), "the held transport must finish before the test exits"
 
 
 def _interstitial():

@@ -143,7 +143,7 @@ It prints `1`, `REDDIT_OFFER` or `FIRST_RUN_DETECTED`, reading only the global f
 - `REDDIT_OFFER`: setup is complete; take the Reddit session offer route, then the original route.
 - `FIRST_RUN_DETECTED`: read the setup-wizard reference through its root gate immediately. That section decides first-run from **every credential source**. A missing `.env` alone is not a first run. If setup is unnecessary, continue silently. If it is required, complete the applicable flow before topic research, subject to its Research Continuation Override.
 
-**Onboarding consent is model-led and host-split.** Ask before browser-cookie reads because setup cannot; preserve refusal, since skip or no answer is never consent. Non-modal hosts relay the welcome verbatim. All host flows offer ScrapeCreators signup once.
+**Onboarding consent is model-led and host-split.** Ask before browser-cookie reads, and preserve refusal, since setup cannot infer consent: a skip or no answer is never consent. Non-modal hosts relay the welcome verbatim. All three host flows offer the ScrapeCreators signup on first run.
 
 If a topic is waiting and the user declines X/browser access or skips, research it with cookie-free sources and never repeat the X question. After findings, resume the deferred ScrapeCreators offer (and saved-key opt-in) **in the same run**. Skip the topic picker when supplied. Discovery remains discovery after onboarding.
 
