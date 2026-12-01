@@ -33,6 +33,7 @@ Common patterns:
 - `REGISTER = [default | exec | dev | creator | eli5]` from an explicit `--register` argument, otherwise `LAST30DAYS_REGISTER`, otherwise `default`. A legacy `ELI5_MODE=true` config means `eli5` when no register was selected. Register words are controls, not part of TOPIC.
 - `TOPIC_A = [first item]` (only if COMPARISON)
 - `TOPIC_B = [second item]` (only if COMPARISON)
+- `OUTPUT_LANGUAGE`: the language explicitly requested by the user. If none is specified, use the language of the user's request. Preserve this variable through research, synthesis, file export, and follow-up.
 
 **Confirm the topic with a branded, truthful message. Build ACTIVE_SOURCES_LIST from the engine's own source diagnostic — do NOT infer availability by checking env vars or `.env`.** The engine resolves credentials at runtime from several places (process environment, `.env`, macOS Keychain, etc.), so a config-file check under-reports sources whose key is not written literally in `.env`. Run the engine's `--diagnose` and read its result:
 

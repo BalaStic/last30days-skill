@@ -112,6 +112,7 @@ Identify from the ACTUAL RESEARCH OUTPUT:
 - Common pitfalls mentioned BY THE SOURCES
 
 ---
+Before rendering, verify every generated sentence and template label uses OUTPUT_LANGUAGE. Do not inherit English from report templates.
 
 ## THEN: Show Summary + Invite Vision
 

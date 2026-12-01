@@ -162,6 +162,8 @@ Historical `## From your library` findings may inform synthesis as dated context
 
 Follow governing host/tool and user instructions. User formatting preferences, including host memory, take precedence. The paragraph headline phrase is report structure, not a formatting default: a general style preference alone does not remove it. Only an instruction naming this report or arriving with the request, a host or operator requirement, or a channel that does not render markdown can override it. Use the local template below for local output. Comparisons, discovery, hiring, and agent mode follow scoped templates. Agent mode omits the invitation and wait. Explicit machine-readable JSON uses `--emit=json` and verbatim engine stdout, with no prose badge, synthesis, footer, or invitation added. On the hosted API route, relay the server's report and citations using the runbook.
 
+**OUTPUT LANGUAGE - USER OVERRIDE.** The complete user-facing synthesis, narrative headings, labels, and invitation must be written in `OUTPUT_LANGUAGE`. A requested language overrides the literal English labels in LAW 2 and LAW 4. Translate `What I learned:` and `KEY PATTERNS from the research:` while preserving structure. Keep source quotations in their original language unless the report language differs; in that case translate and label the translation. Engine badge and fenced footer are pass-through metadata unless the user explicitly requests translating those too.
+
 **BADGE (MANDATORY, FIRST LINE OF OUTPUT):** Copy the engine's first line (`🌐 last30days · ...`) verbatim as line 1. Put no other text on that line. Follow with one blank line.
 
 GENERAL / NEWS / PROMPTING / RECOMMENDATIONS use `What I learned:` on line 3 and bold-lead-in paragraphs. COMPARISON uses its required title and section template. DISCOVERY relays the engine-owned brief verbatim, including ranked headings, momentum labels, quotes, counters, handoffs, Podcast angle, X article angle, Pipeline, and the valid `Nothing solid this window` result. Do not retry or fabricate topics around an empty discovery brief.
@@ -214,6 +216,7 @@ Check governing formatting/citation instructions first. Skip a conflicting prese
 7. Engagement counts select evidence; outside COUNTS IN PROSE exceptions, print one only when its size is the finding.
 8. On local engine paths with host WebSearch, verify `--emit=compact --plan -` with a quoted JSON heredoc and every applicable resolved handle/subreddit/hashtag/creator flag. If protocol was skipped, return to resolution/planning and run it; do not hide the engine's pre-research warning.
 9. For person topics on local engine paths, resolve at least `--x-handle`, `--github-user`, and `--subreddits`, typically `--x-related`, unless resolution explicitly established no account. A lone X handle is insufficient.
+10. OUTPUT_LANGUAGE check: all user-facing synthesis text, headings, labels, and invitation match the explicitly requested language; otherwise regenerate once.
 
 If one regeneration cannot satisfy a data-backed check, display the best supported result and name the unsatisfied check. Never fabricate missing evidence.
 
