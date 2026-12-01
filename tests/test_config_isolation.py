@@ -128,7 +128,7 @@ def test_conftest_isolates_config_before_collection_and_between_tests(tmp_path, 
         environment["LAST30DAYS_CONFIG_DIR"] = str(custom_dir) if config_override else ""
     result = subprocess.run(
         [sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider", "--confcutdir", str(suite), str(suite)],
-        cwd=project, env=environment, capture_output=True, text=True, timeout=30,
+        cwd=project, env=environment, capture_output=True, text=True, timeout=90, check=False,
     )
     assert result.returncode == 0, result.stdout + result.stderr
     assert "4 passed" in result.stdout

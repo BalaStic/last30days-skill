@@ -339,8 +339,11 @@ def _extract_homepage_hrefs(html_text: str) -> list[tuple[str, bool]]:
     """Extract (href, in_chrome) pairs from homepage HTML in a single linear pass."""
     if not html_text:
         return []
+    bounded_html = html_text[:_MAX_OFFICIAL_SITE_HTML_BYTES]
+    if "href" not in bounded_html.lower():
+        return []
     parser = _SocialLinkParser()
-    parser.feed(html_text[:_MAX_OFFICIAL_SITE_HTML_BYTES])
+    parser.feed(bounded_html)
     parser.close()
     return parser.hrefs
 
